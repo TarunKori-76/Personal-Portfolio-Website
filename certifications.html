@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarun's Hub | Certificates</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <div class="brand">Tarun's Hub</div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="resume.html">Resume</a>
+        <a class="nav-link active" href="certifications.html">Certificates</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container page">
+
+    <section class="card fade-up">
+      <h2 class="page-title"><i data-lucide="award"></i> Professional Certificates</h2>
+      <p class="muted center">A showcase of completed courses and workshops.</p>
+
+      <div class="cert-grid">
+
+        <div class="cert-card">
+          <img src="x3.jpg" alt="Reliance Skill Certificate" />
+          <h4>Reliance Skill Certificate</h4>
+          <p>Proficiency in Machine Learning.</p>
+          <button class="btn small" onclick="openImage('x3.jpg')">View</button>
+        </div>
+
+        <div class="cert-card">
+          <img src="x2.jpg" alt="Geek For Geeks Certificate" />
+          <h4>Geek For Geeks Certificate</h4>
+          <p>Mastering Generative AI and ChatGPT.</p>
+          <button class="btn small" onclick="openImage('x2.jpg')">View</button>
+        </div>
+
+        <div class="cert-card">
+          <img src="x1.jpg" alt="Career Essential Certificate" />
+          <h4>Career Essential Certificate</h4>
+          <p>Career Essentials in Generative AI by Microsoft & LinkedIn.</p>
+          <button class="btn small" onclick="openImage('x1.jpg')">View</button>
+        </div>
+
+      </div>
+
+      <p class="note">
+        <i data-lucide="info"></i>
+        Replace x3.jpg, x2.jpg, x1.jpg with your real certificate images.
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- Image Modal -->
+  <div class="modal" id="imgModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <img id="modalImg" src="" alt="Certificate Full View">
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 Tarun Kori. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
